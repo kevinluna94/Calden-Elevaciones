@@ -38,4 +38,28 @@
         </image:image>
     </url>
 
+    <!-- Landing de campaña: subida por balcón en CABA (Google Ads) -->
+    <url>
+        <loc>https://caldenelevaciones.com/elevaciones-caba</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://caldenelevaciones.com/assets/images/landing/maniobra-izaje-caba-poster.jpg</image:loc>
+            <image:title>Maniobra de izaje por balcón de Caldén Elevaciones en CABA</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://caldenelevaciones.com/assets/images/landing/og-elevaciones-caba.jpg</image:loc>
+            <image:title>Equipo de Caldén Elevaciones izando una pieza por el balcón</image:title>
+        </image:image>
+    </url>
+
+    <!-- Política de privacidad -->
+    <url>
+        <loc>https://caldenelevaciones.com/privacidad</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+    </url>
+
 </urlset>
