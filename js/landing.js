@@ -28,7 +28,7 @@
         // Completar con los datos de la cuenta de Ads. Si quedan vacíos, no se
         // carga ningún script de medición (la página no pierde velocidad).
         googleAds: {
-            conversionId: '',      // Ej.: 'AW-123456789'
+            conversionId: 'AW-18511631805', // Etiqueta de Google de la cuenta
             leadLabel: '',         // Etiqueta de conversión "Envío de formulario"
             whatsappLabel: '',     // Etiqueta de conversión "Clic en WhatsApp"
             phoneLabel: '',        // Etiqueta de conversión "Clic en teléfono"
