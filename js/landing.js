@@ -28,8 +28,8 @@
         // Completar con los datos de la cuenta de Ads. Si quedan vacíos, no se
         // carga ningún script de medición (la página no pierde velocidad).
         googleAds: {
-            conversionId: 'AW-18511631805', // Etiqueta de Google de la cuenta
-            leadLabel: '',         // Etiqueta de conversión "Envío de formulario"
+            conversionId: 'AW-18511631805',        // Etiqueta de Google de la cuenta
+            leadLabel: 'HnFMCPbvpsMdEL2rhPtE',     // Conversión "Lead landing - Presupuesto WhatsApp"
             whatsappLabel: '',     // Etiqueta de conversión "Clic en WhatsApp"
             phoneLabel: '',        // Etiqueta de conversión "Clic en teléfono"
             leadValue: 0,          // Valor opcional por lead (ARS)

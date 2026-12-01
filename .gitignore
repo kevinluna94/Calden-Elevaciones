@@ -1,0 +1,5 @@
+# Archivos temporales de QA y sistema
+.qa/
+.DS_Store
+Thumbs.db
+*.log
